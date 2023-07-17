@@ -81,3 +81,25 @@ After the deps have been built, the next step can be performed.
 
 ## Building the slicer
 
+In order to build the slicer, the folder must first be changed again if a build of the dependencies was previously carried out. If no dependencies have been built before, the following steps can be skipped.
+
+`cd ..`
+
+`cd ..`
+
+After the folder has been changed again and the following path is displayed as the position in the console, you can start building the slicer: `C:\src\GalaxySlicer\GalaxySlicer`
+
+To build the slicer, enter the following command in the console: 
+
+`build_release_vs2022.bat studio`
+
+Building the slicer can take a while, depending on the computing power it can take shorter or longer.
+
+On a computer with an `AMD Ryzen 9 5950X with DDR4 64GB`, it takes about 12 minutes to build the slicer.
+
+***
+After the slicer has been built, you will find the slicer in the following folder in your Explorer:
+
+`C:\src\GalaxySlicer\GalaxySlicer\build\GalaxySlicer`
+
+The `GalaxySlicer` folder in the `build` folder can then be copied anywhere on the computer.
