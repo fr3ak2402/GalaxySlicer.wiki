@@ -38,7 +38,7 @@ Download Visual Studio Community 2022 from the following link: [Visual Studio Co
 
 After downloading, run the exe and follow the installation steps, importantly accept the **default settings**.
 
-After installing the Visual Studio Launcher, VS 2022 is installed. When VS2022 is installed, a window appears showing the modules of VS 2022. It is essential to select the **Desktop Development with C++** in this window, as they are not selected by default. After these have been selected, the installation of VS 2022 can be executed.
+After installing the Visual Studio Launcher, VS 2022 is installed. When VS2022 is installed, a window appears showing the modules of VS 2022. It is essential to select the **`Desktop Development with C++`** in this window, as they are not selected by default. After these have been selected, the installation of VS 2022 can be executed.
 
 <img width="637" alt="vs2022-installer-workloads" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/0e8fb4dd-f301-44e2-8352-38e780fb0cea">
 
@@ -46,3 +46,9 @@ After installing the Visual Studio Launcher, VS 2022 is installed. When VS2022 i
 After installing all the tools, your computer is ready for compiling.
 
 ## Download slicer source code
+
+The source code of the slicer is deposited in the repository, the code can be downloaded under the following link: [GalaxySlicer source code](https://github.com/fr3ak2402/GalaxySlicer)
+
+Make sure you are in the `main branch` of the repository. On the website there is a green button called Code click on this button to download the source code as a zip.
+
+<img width="928" alt="Bildschirmfoto 2023-07-17 um 23 25 28" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/4d28cd1a-4160-478e-98c4-2682035edd03">
