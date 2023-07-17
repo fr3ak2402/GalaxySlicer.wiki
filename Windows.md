@@ -52,3 +52,32 @@ The source code of the slicer is deposited in the repository, the code can be do
 Make sure you are in the `main branch` of the repository. On the website there is a green button called Code click on this button to download the source code as a zip.
 
 <img width="928" alt="Bildschirmfoto 2023-07-17 um 23 25 28" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/4d28cd1a-4160-478e-98c4-2682035edd03">
+
+After the zip has been downloaded, folders must be created. Create a folder on the C: drive called `src`. Change to the `src` folder and create a folder called `GalaxySlicer`. In the folder `GalaxySlicer` the downloaded zip should be extracted. 
+
+***
+After downloading the source code and unpacking it to the following folder. You can continue with the next step for compiling.
+
+## Building the dependencies
+
+Dependencies are needed to build a programme. These contain libraries that contain a specific function or data for compiling the source code.
+
+To build the dependencies, the x64 Developer Command Prompt for VS 2022 must be opened.
+
+**Important: Perform the steps one after the other as follows, no other order is possible.**
+
+The following commands are entered in the console:
+
+`cd C:\src\GalaxySlicer\GalaxySlicer`
+
+`build_release_vs2022.bat deps`
+
+Building the deps can take a while, depending on the computing power it can take shorter or longer.
+
+On a computer with an `AMD Ryzen 9 5950X with DDR4 64GB`, it takes about 5 minutes to build the deps.
+
+***
+After the deps have been built, the next step can be performed.
+
+## Building the slicer
+
