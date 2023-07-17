@@ -6,7 +6,7 @@
 
 ## How to
 
-* **[Translation guide](https://github.com/fr3ak2402/GalaxySlicer/wiki/Add--edit-a-translation)**
+* **[Translation guide](https://github.com/fr3ak2402/GalaxySlicer/wiki/Translation-guide)**
 
 * **[Compile GalaxySlicer](https://github.com/fr3ak2402/GalaxySlicer/wiki/Compile-GalaxySlicer)**
   * _[Windows](https://github.com/fr3ak2402/GalaxySlicer/wiki/Windows)_
