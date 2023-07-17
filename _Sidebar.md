@@ -8,6 +8,7 @@
 
 * **[Translation guide](https://github.com/fr3ak2402/GalaxySlicer/wiki/Translation-guide)**
   * _[Create translation](https://github.com/fr3ak2402/GalaxySlicer/wiki/Create-translation)_
+  * _[Modify a translation](https://github.com/fr3ak2402/GalaxySlicer/wiki/Modify-a-translation)_
 
 * **[Compile GalaxySlicer](https://github.com/fr3ak2402/GalaxySlicer/wiki/Compile-GalaxySlicer)**
   * _[Windows](https://github.com/fr3ak2402/GalaxySlicer/wiki/Windows)_
