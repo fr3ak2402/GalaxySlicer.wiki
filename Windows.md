@@ -103,3 +103,15 @@ After the slicer has been built, you will find the slicer in the following folde
 `C:\src\GalaxySlicer\GalaxySlicer\build\GalaxySlicer`
 
 The `GalaxySlicer` folder in the `build` folder can then be copied anywhere on the computer.
+
+## Notes
+
+If the deps or slicer are to be built again, folders must be deleted beforehand.
+
+When rebuilding the dependencies, the following folder must be deleted previously:
+
+`C:\src\GalaxySlicer\GalaxySlicer\deps\build`
+
+When rebuilding the slicer, the following folder must be deleted previously:
+
+`C:\src\GalaxySlicer\GalaxySlicer\build`
