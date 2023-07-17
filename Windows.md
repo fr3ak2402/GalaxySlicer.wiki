@@ -38,7 +38,7 @@ Download Visual Studio Community 2022 from the following link: [Visual Studio Co
 
 After downloading, run the exe and follow the installation steps, importantly accept the **default settings**.
 
-After installing the Visual Studio Launcher, VS 2022 is installed. When VS2022 is installed, a window appears showing the modules of VS 2022. It is essential to select the **C++ Developer Tools** in this window, as they are not selected by default. After these have been selected, the installation of VS 2022 can be executed.
+After installing the Visual Studio Launcher, VS 2022 is installed. When VS2022 is installed, a window appears showing the modules of VS 2022. It is essential to select the **Desktop Development with C++** in this window, as they are not selected by default. After these have been selected, the installation of VS 2022 can be executed.
 
 <img width="637" alt="vs2022-installer-workloads" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/0e8fb4dd-f301-44e2-8352-38e780fb0cea">
 
