@@ -1,1 +1,48 @@
-test
+## Install the tools
+
+**Important: Install the tools one after the other as instructed.**
+
+The following tools must be installed for compiling:
+
+> Git
+
+Download Git for Windows from the following link: [Git for Windows](https://git-scm.com/download/win)
+
+<img width="1062" alt="Bildschirmfoto 2023-07-17 um 22 28 25" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/a81462cf-d552-469e-a33f-8fabe9ff052a">
+
+After downloading, run the exe and follow the installation steps, importantly accept the **default settings**.
+
+> Strawberry Perl
+
+Download Strawberry Perl for Windows from the following link: [Strawberry Perl for Windows](https://git-scm.com/download/win)
+
+<img width="699" alt="Bildschirmfoto 2023-07-17 um 22 33 20" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/078d8beb-d6c5-4649-89f2-64688805406f">
+
+After downloading, run the msi and follow the installation steps, importantly accept the **default settings**.
+
+> Cmake
+
+Download Cmake from the following link: [Cmake](https://cmake.org/download/)
+
+Note: Download the latest version and not a release candidate!!!
+
+<img width="1124" alt="Bildschirmfoto 2023-07-17 um 22 36 49" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/98e80587-5645-455e-93ec-2a9d74831bd5">
+
+After downloading, run the msi and follow the installation steps, importantly accept the **default settings**.
+
+> Visual Studio 2022
+
+Download Visual Studio Community 2022 from the following link: [Visual Studio Community 2022](https://visualstudio.microsoft.com/vs/)
+
+<img width="1165" alt="Bildschirmfoto 2023-07-17 um 22 41 55" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/364f72de-4c5c-4b98-9134-6ab14d8214bd">
+
+After downloading, run the exe and follow the installation steps, importantly accept the **default settings**.
+
+After installing the Visual Studio Launcher, VS 2022 is installed. When VS2022 is installed, a window appears showing the modules of VS 2022. It is essential to select the **C++ Developer Tools** in this window, as they are not selected by default. After these have been selected, the installation of VS 2022 can be executed.
+
+<img width="637" alt="vs2022-installer-workloads" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/0e8fb4dd-f301-44e2-8352-38e780fb0cea">
+
+***
+After installing all the tools, your computer is ready for compiling.
+
+## Download slicer source code
