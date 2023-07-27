@@ -16,6 +16,6 @@ Open the GalaxySlicer folder and click on the galaxy-slicer.exe
 
 ### Troubles
 
-If you have problems starting the GalaxySlicer, then install the following: [MicrosoftEdgeWebView2RuntimeInstallerX64](https://github.com/SoftFever/BambuStudio-SoftFever/releases/download/v1.0.10-sf2/MicrosoftEdgeWebView2RuntimeInstallerX64.exe)  
+If you have problems starting the GalaxySlicer, then install the following: [vcredist2019_x64](https://github.com/SoftFever/BambuStudio-SoftFever/releases/download/v1.0.10-sf2/vcredist2019_x64.exe) 
 
-If the printer selection is not displayed correctly, then install the following: [vcredist2019_x64](https://github.com/SoftFever/BambuStudio-SoftFever/releases/download/v1.0.10-sf2/vcredist2019_x64.exe)  
+If the printer selection is not displayed correctly, then install the following: [MicrosoftEdgeWebView2RuntimeInstallerX64](https://github.com/SoftFever/BambuStudio-SoftFever/releases/download/v1.0.10-sf2/MicrosoftEdgeWebView2RuntimeInstallerX64.exe)  
