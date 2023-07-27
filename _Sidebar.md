@@ -6,6 +6,10 @@
 
 ## How to
 
+* **[Install GalaxySlicer](https://github.com/fr3ak2402/GalaxySlicer/wiki/Install-GalaxySlicer)**
+  * _[Install on Windows](https://github.com/fr3ak2402/GalaxySlicer/wiki/Install-on-Windows)_
+  * _[Install on macOS](https://github.com/fr3ak2402/GalaxySlicer/wiki/Install-on-macOS)_
+
 * **[Translation guide](https://github.com/fr3ak2402/GalaxySlicer/wiki/Translation-guide)**
   * _[Create translation](https://github.com/fr3ak2402/GalaxySlicer/wiki/Create-translation)_
   * _[Modify a translation](https://github.com/fr3ak2402/GalaxySlicer/wiki/Modify-a-translation)_
