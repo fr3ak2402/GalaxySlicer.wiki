@@ -2,7 +2,7 @@
 
 > Download the GalaxySlicer
 
-Download the latest release of Galaxy Slicer from the following link: [GalaxySlicer Releases](https://github.com/fr3ak2402/GalaxySlicer/releases)
+Download the latest release of GalaxySlicer from the following link: [GalaxySlicer Releases](https://github.com/fr3ak2402/GalaxySlicer/releases)
 
 > Copy the GalaxySlicer.app to the Applications folder
 
