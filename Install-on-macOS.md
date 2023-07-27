@@ -16,4 +16,4 @@ Open the terminal and enter the following command in the terminal:
 
 > Open Launchpad
 
-Click GalaxySlicer in the launchpad and the slicer will start.
+Click `GalaxySlicer` in the launchpad and the slicer will start.
