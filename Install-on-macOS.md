@@ -6,7 +6,7 @@ Download the latest release of Galaxy Slicer from the following link: [GalaxySli
 
 > Copy the GalaxySlicer.app to the Applications folder
 
-Open Finder and go to the Downloads folder. Move the GalaxySlicer.app file from the Downloads folder to the Applications folder.
+Open Finder and go to the Downloads folder. Move the `GalaxySlicer.app` file from the Downloads folder to the Applications folder.
 
 > Open the terminal
 
