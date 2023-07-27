@@ -10,7 +10,7 @@ Unzip the zip and copy the contents to any location on your computer of your cho
 
 > Start GalaxySlicer
 
-Open the GalaxySlicer folder and click on the galaxy-slicer.exe
+Open the GalaxySlicer folder and click on the `galaxy-slicer.exe`
 
 ***
 
