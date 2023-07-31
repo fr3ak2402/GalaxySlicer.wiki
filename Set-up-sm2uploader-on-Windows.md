@@ -30,3 +30,45 @@ After you have run the exe, your `IP address` will be displayed, note this in be
 
 > open GalaxySlicer
 
+Open the Windows Start menu and click on GalaxySlicer.
+
+> create a Snapmaker J1
+
+To create a Snapmaker J1, the printer selection must be opened, this is opened with the gear at the top of the Printer tab:
+
+![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/7071e0fd-ad84-4392-9e7d-703d7c3abbc7)
+
+When choosing a printer, choose a Snapamker with any nozzle diameter and then click confirm:
+
+![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/2bb64d67-bfcd-4855-a321-684d509bec12)
+
+> Switch to advanced mode
+
+To switch to advanced mode, click on the follow button next to advanced:
+
+![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/c3b3f4a8-90fe-4816-923c-44405b892f3c)
+
+> Adding a second filament
+
+To add another filament, click on the plus in the Filament tab.
+
+> switch to the Others tab
+
+Click Others to switch the tab.
+
+![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/ac1f21f5-c0f6-4534-ad98-4b46ceb6b663)
+
+> Setting up the post processor
+
+Scroll all the way down until the post-processor input field appears.
+
+![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/4f4c4392-a9ba-43f4-80b2-943deb1724b5)
+
+Replace the text `~/sm2uploader -fix -host J1X2;
+;` from the text box with the following text: `C:\j1\sm2uploader.exe -fix -host [IP-Adresse];`
+
+After the text has been replaced, the `[IP-Adresse]` must be replaced with the noted IP address from the cmd window.
+
+So it looks like this:
+![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/f8943e13-e134-4654-bd81-2ee88ace9d39)
+
