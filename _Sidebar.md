@@ -19,5 +19,5 @@
   * _[macOS](https://github.com/fr3ak2402/GalaxySlicer/wiki/macOS)_
 
 * **[Configuring sm2uploader](https://github.com/fr3ak2402/GalaxySlicer/wiki/Configuring-sm2uploader)**
-  * _[Windows]()_
+  * _[Windows](https://github.com/fr3ak2402/GalaxySlicer/wiki/Set-up-sm2uploader-on-Windows)_
   * _[macOS]()_
