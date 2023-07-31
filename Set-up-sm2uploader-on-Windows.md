@@ -70,5 +70,7 @@ Replace the text `~/sm2uploader -fix -host J1X2;
 After the text has been replaced, the `[IP-Adresse]` must be replaced with the noted IP address from the cmd window.
 
 So it looks like this:
+
 ![image](https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/f8943e13-e134-4654-bd81-2ee88ace9d39)
+
 
