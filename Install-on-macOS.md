@@ -12,7 +12,7 @@ Open Finder and go to the Downloads folder. Move the `GalaxySlicer.app` file fro
 
 Open the terminal and enter the following command in the terminal: 
 
-`xattr -d com.apple.quarantine ./GalaxySlicer.app`
+`sudo xattr -d com.apple.quarantine /Applications/GalaxySlicer.app`
 
 > Open Launchpad
 
