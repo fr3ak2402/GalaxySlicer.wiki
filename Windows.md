@@ -12,6 +12,14 @@ Download Git for Windows from the following link: [Git for Windows](https://git-
 
 After downloading, run the exe and follow the installation steps, importantly accept the **default settings**.
 
+> gettext
+
+Download gettext for Windows from the following link: [gettext for Windows](https://mlocati.github.io/articles/gettext-iconv-windows.html)
+
+<img width="886" alt="Bildschirmfoto 2023-09-09 um 16 20 37" src="https://github.com/fr3ak2402/GalaxySlicer/assets/96239814/098a8d58-0ffe-4799-b15a-63a1989125ea">
+
+After downloading, run the exe and follow the installation steps, importantly accept the default settings.
+
 > Strawberry Perl
 
 Download Strawberry Perl for Windows from the following link: [Strawberry Perl for Windows](https://git-scm.com/download/win)
