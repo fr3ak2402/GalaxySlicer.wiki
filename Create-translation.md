@@ -37,3 +37,7 @@ You open the console of the operating system and change to the folder of the Gal
 > macOS
 
 `run_gettext.sh --full`
+
+## Testing the translation
+
+To test the translation, the slicer must be compiled. For more information on compiling the slicer, see the following link: [Compile GalaxySlicer](https://github.com/fr3ak2402/GalaxySlicer/wiki/Compile-GalaxySlicer)
