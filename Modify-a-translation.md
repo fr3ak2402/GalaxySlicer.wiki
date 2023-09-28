@@ -6,7 +6,7 @@ The folder of the respective language is named after the ISO 639-1 Language Code
 
 A list of `ISO 639-1` language codes can be found at the following link: [ISO 639-1 Language Codes List](https://www.w3schools.com/tags/ref_language_codes.asp)
 
-When you open the created file in the language folder, you can enter the translation of the language to be translated under the English translation. When the translation is finished, save the changes in the file.
+When you open the file in the language folder, you can modify the translation of the language to be translated under the English translation. When the translation is finished, save the changes in the file.
 
 ## Creation of the final translation files
 
