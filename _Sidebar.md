@@ -6,6 +6,10 @@
 
 * **[Overview](https://github.com/fr3ak2402/GalaxySlicer/wiki/Calibration-Overview)**
 
+## Postprocessor
+
+* **[Python](https://github.com/fr3ak2402/GalaxySlicer/wiki/Postprocessor-(Python))**
+
 ## How to
 
 * **[Install GalaxySlicer](https://github.com/fr3ak2402/GalaxySlicer/wiki/Install-GalaxySlicer)**
