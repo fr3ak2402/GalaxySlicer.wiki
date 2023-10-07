@@ -1,4 +1,4 @@
-Since V1.0.0-beta GalaxySlicer supports Python. This allows an easy use of Python without having a Python installation installed on the computer. This article explains how to specify a Python post processor to use it smoothly in GalaxySlicer.
+Since V1.0.0-beta2 GalaxySlicer supports Python. This allows an easy use of Python without having a Python installation installed on the computer. This article explains how to specify a Python post processor to use it smoothly in GalaxySlicer.
 
 ## Usage
 
