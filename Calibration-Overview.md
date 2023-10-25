@@ -2,7 +2,7 @@ The GalaxySlicer supports different calibration tools. These can be divided into
 
 ### Temperature
 
-* [https://github.com/fr3ak2402/GalaxySlicer/wiki/Calibration-(Temp-Tower)](Temp Tower)
+* [Temp Tower](https://github.com/fr3ak2402/GalaxySlicer/wiki/Calibration-(Temp-Tower))
 
 ### Flow rate
 
